@@ -120,5 +120,5 @@ This project is licensed under the ISC License.
 
 ---
 
-Made with ❤️ by [Yashraj]
+Made ❤️ by Yashraj
 
